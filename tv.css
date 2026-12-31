@@ -120,3 +120,6 @@ body:has(.mini-b) #meld{display:none}
 .mini-g{position:absolute;left:40px;top:26px;width:400px;z-index:3;background:#1c1450ee;color:#fff;border-radius:34px;padding:22px 26px 26px;font-size:50px;line-height:1.08;font-weight:800;text-align:center;text-wrap:balance;animation:mini-g .3s both}.mini-g.tanz{background:#1b7f58}.mini-g.stopp{background:#d3264a;font-size:60px}@keyframes mini-g{0%{transform:scale(.8);opacity:.4}70%{transform:scale(1.06)}100%{transform:scale(1);opacity:1}}
 .mini-b[data-mg=stuhl] .mini-s,.mini-b[data-mg=torte] .mini-s{right:auto;left:36px;bottom:36px;font-size:27px;padding:6px 22px 6px 8px;gap:10px}.mini-b[data-mg=stuhl] .mini-s b,.mini-b[data-mg=torte] .mini-s b{font-size:31px}.mini-b[data-mg=stuhl] .mini-s+.mini-s,.mini-b[data-mg=torte] .mini-s+.mini-s{bottom:120px}.mini-b[data-mg=stuhl] .mini-s+.mini-s+.mini-s,.mini-b[data-mg=torte] .mini-s+.mini-s+.mini-s{bottom:204px}
 /* MINI2 ENDE */
+
+/* gewürfelte Zahl in der Rangliste */
+.rz em.wf{background:#fff;color:#1d1450;border-radius:8px;min-width:1.35em;text-align:center;padding:0 .2em;font-weight:800;box-shadow:0 3px 0 #d9b56a}
